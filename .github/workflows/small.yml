@@ -1,5 +1,9 @@
 name: small
 
+concurrency:
+  group: autosync-small
+  cancel-in-progress: false
+
 on:
   push:
     paths:

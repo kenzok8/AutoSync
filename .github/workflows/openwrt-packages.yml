@@ -1,5 +1,9 @@
 name: openwrt-packages
 
+concurrency:
+  group: autosync-openwrt-packages
+  cancel-in-progress: false
+
 on:
   push:
     paths:

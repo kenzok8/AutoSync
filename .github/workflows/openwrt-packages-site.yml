@@ -1,5 +1,9 @@
 name: openwrt-packages site
 
+concurrency:
+  group: autosync-openwrt-packages-site
+  cancel-in-progress: false
+
 on:
   schedule:
     - cron: 30 3 * * *

@@ -71,6 +71,8 @@ cp maofan/README.md luci-theme-maofan/
 mkdir -p luci-theme-maofan/docs/images
 cp maofan/docs/images/*.jpg luci-theme-maofan/docs/images/
 rm -rf maofan
+# luci-theme-lxinwrt 预编译的 htdocs 静态资源仅在 dist 分支
+git clone --depth 1 -b dist https://github.com/52Lxcloud/luci-theme-lxinwrt
 git_sparse_clone main https://github.com/kenzok78/luci-design-bundle luci-design-bundle luci-theme-design luci-app-design-config
 git clone --depth 1 https://github.com/kenzok8/openwrt-tower openwrt-tower && mv -n openwrt-tower/*tower ./; rm -rf openwrt-tower
 #git clone --depth 1 -b lede https://github.com/pymumu/luci-app-smartdns
